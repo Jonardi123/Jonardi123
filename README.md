@@ -2,6 +2,8 @@
 
 Local-first AI tools. Consumer GPU. No cloud required to chat.
 
+Site: [jonardi123.github.io](https://jonardi123.github.io)
+
 I build the product around the model: routing, tools, memory, receipts, training data.
 The model is swappable. The layer is not.
 
