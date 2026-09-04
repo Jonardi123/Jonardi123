@@ -1,16 +1,21 @@
-## Hi there 👋
+# Jonard
 
-<!--
-**Jonardi123/Jonardi123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Local-first AI tools. Consumer GPU. No cloud required to chat.
 
-Here are some ideas to get you started:
+I build the product around the model: routing, tools, memory, receipts, training data.
+The model is swappable. The layer is not.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Now
+
+- **[Nebula](https://github.com/Jonardi123/nebula)** — local AI operating layer (Windows + iPhone) on top of LM Studio
+- **[failtrace](https://github.com/Jonardi123/failtrace)** — failure-recovery traces + harness + SFT pack for small agents
+- **[local-chat-studio](https://github.com/Jonardi123/local-chat-studio)** — chat client for local OpenAI-compatible servers
+- **[RIFF](https://github.com/Jonardi123/RIFF)** — local YouTube → MP3 on loopback only
+
+## Stack
+
+Python · TypeScript · Tauri · React · LM Studio · QLoRA / GGUF · RX 570
+
+## Rule
+
+If I cannot eval it, I do not train it.
