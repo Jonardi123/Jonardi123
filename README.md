@@ -18,10 +18,10 @@ The model is swappable. The layer is not.
 
 Ion Labs model releases, with weights and model information hosted on Hugging Face.
 
-| Model | Parameters | Model repository |
+| Model | Parameters | Weights |
 | --- | ---: | --- |
-| **Ion-25M** | 25M | [Hugging Face](https://huggingface.co/jonardi/Ion-25M) |
-| **Ion-1.7B** | 1.7B | [Hugging Face (GGUF)](https://huggingface.co/jonardi/Ion-1.7B-GGUF) |
+| **[Ion-25M](https://github.com/Jonardi123/Ion-25M)** | 25M | [Hugging Face](https://huggingface.co/jonardi/Ion-25M) |
+| **[Ion-1.7B](https://github.com/Jonardi123/Ion-1.7B)** | 1.7B | [Hugging Face (GGUF)](https://huggingface.co/jonardi/Ion-1.7B-GGUF) |
 
 ## Stack
 
